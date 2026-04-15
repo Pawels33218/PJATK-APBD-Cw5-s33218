@@ -6,7 +6,7 @@ public class Reservation : IValidatableObject
 {
     public int Id { get; set; }
 
-    [Range(1, int.MaxValue, ErrorMessage = "RoomId musi być większe od zera.")]
+    [Range(1, int.MaxValue, ErrorMessage = " musi być większe od zera.")]
     public int RoomId { get; set; }
 
     [Required(ErrorMessage = "OrganizerName jest wymagane.")]
